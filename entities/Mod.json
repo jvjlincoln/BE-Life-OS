@@ -1,0 +1,36 @@
+{
+  "name": "BodyGoal",
+  "type": "object",
+  "properties": {
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "body_part": {
+      "type": "string",
+      "enum": ["head", "torso", "left_arm", "right_arm", "left_leg", "right_leg"]
+    },
+    "type": {
+      "type": "string",
+      "enum": ["strength", "cardio", "mobility", "nutrition", "recovery", "habit"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["planned", "active", "completed"],
+      "default": "planned"
+    },
+    "progress": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "target_weeks": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 104
+    },
+    "cadence": { "type": "string" },
+    "metric": { "type": "string" },
+    "notes": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" }
+  },
+  "required": ["name", "body_part", "type"]
+}

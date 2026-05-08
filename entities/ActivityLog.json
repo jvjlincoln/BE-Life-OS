@@ -1,0 +1,13 @@
+{
+  "name": "ActivityLog",
+  "type": "object",
+  "properties": {
+    "action": { "type": "string" },
+    "mod_id": { "type": "string" },
+    "mod_name": { "type": "string" },
+    "goal_id": { "type": "string" },
+    "goal_name": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" }
+  },
+  "required": ["action"]
+}
